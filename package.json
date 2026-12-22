@@ -1,0 +1,11 @@
+{
+  "name": "hashimal",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "哈希兽 — every word hatches a deterministic SHA-256 creature in your browser.",
+  "scripts": {
+    "test": "node tests/hashimal.test.js"
+  },
+  "license": "MIT"
+}
